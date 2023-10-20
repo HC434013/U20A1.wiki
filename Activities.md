@@ -40,6 +40,9 @@ Some organisations may use their own proprietary ticketing system, but there are
 
 Ticketing is a clean and detailed form of tech support. They're easy to use for solving problems and are easy to look back on for future reference on a potentially similar problem. Considering it's prior popularity among businesses, it's a no brainer for most organisations to use this for employee tech support.
 
+## Data Management
+
+The field of data management is when an organisation procures, analyses and stores data in a regulatory and secure way. Before even considering collecting any data, an organisation must consider the national regulations behind data collection, outlining which data they are allowed to collect and how they collect it. 
 
 [^1]: https://www.assetleadership.net/iso55000-base/iso-55000-asset-management-overview
 [^2]: https://en.wikipedia.org/wiki/WannaCry_ransomware_attack
