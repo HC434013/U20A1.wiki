@@ -48,7 +48,7 @@ A data management strategy is essentially a long-term plan to collect data effic
 
 However, before an organisation even considers collecting data, they must abide by the many data collection regulations around the world. Among the most well known laws are the USA's COPPA (Children's Online Privacy Protection Act) and Europe's GDPR (General Data Protection Regulation). Companies like Meta that have dodged these regulations and mishandled user data in the past have been fined upwards of £1 billion, so it is deeply imperative to work regulatory compliance into a data management strategy.
 
-Software like Astera can be used to streamline data management. Software can be used to automate sorting of data, automated reporting of data for analysis and preparing data for executive decisions. 
+Software like Astera can be used to streamline data management by automating sorting of data, reporting of data for analysis and preparing data for executive decisions. 
 
 A lot of storage is also required for the data that organisations collect. Solutions to this include a corporate cloud plan with a company like Google or Microsoft; or onsite storage stored locally on a server. Some companies have both, with the cloud acting as a backup in the event of a data loss disaster.
 
