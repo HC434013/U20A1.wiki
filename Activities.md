@@ -1,6 +1,6 @@
 ## Asset Management
 
-Asset management is a method of organising and realising value of a company in the form of the assets that organisation owns. An asset could be recognised as a physical item, a piece of information or legal declaration of ownership (e.g intellectual property). The international standard for asset management is the ISO 55000 series of standards, precisely defining an asset as an "item, thing or entity that has potential or actual value to an organization."[^1]
+Asset management is a method of organising and realising value of a company in the form of the assets that organisation owns. An asset could be recognised as a physical item, a piece of information or legal declaration of ownership (e.g. intellectual property). The international standard for asset management is the ISO 55000 series of standards, precisely defining an asset as an "item, thing or entity that has potential or actual value to an organization."[^1]
 
 In the context of an IT support system, assets usually consist of computers, servers, software licenses and other devices. Asset management in an IT system consists of keeping track of who is using something, where that item is and how it is being used.
 
@@ -26,7 +26,7 @@ Lifecycle management can be easily broken down into five stages:
 
 Most software utilities for asset management do come with toolsuites for lifespan tracking as well as typical asset paper trail functionality.
 
-Staying up to date on the lifespan of assets is important, as unknowingly sticking to potentially unmaintained assets that are end-of-life by the manufacturer can cause massive issues for a business if a technical problem occurs. The shining example of an incident relating to poor lifecycle management was the WannaCry ransomware cyberattack that targeted the NHS in 2017. The NHS had been using computer systems running the EOL Windows XP operating system from Microsoft, leaving them wide open for attackers to infect their systems and cause millions in damages.[^2]
+Staying up to date on the lifespan of assets is important, as unknowingly sticking to potentially unmaintained assets that are end-of-life by the manufacturer can cause massive issues for a business if a technical problem occurs. The shining example of an incident relating to poor lifecycle management was the WannaCrypt ransomware cyberattack that targeted the NHS in 2017. The NHS had been using computer systems running the EOL Windows XP operating system from Microsoft, leaving them wide open for attackers to infect their systems and cause millions in damages.[^2]
 
 ## Support Ticketing
 
@@ -42,7 +42,11 @@ Ticketing is a clean and detailed form of tech support. They're easy to use for 
 
 ## Data Management
 
-The field of data management is when an organisation procures, analyses and stores data in a regulatory and secure way. Before even considering collecting any data, an organisation must consider the national regulations behind data collection, outlining which data they are allowed to collect and how they collect it. 
+The field of data management is when an organisation procures, analyses and stores data in a regulatory and secure way. More and more companies are becoming reliant on non-fungible assets nowadays to reach goals and make a profit, so forming a good data management strategy and keeping data secure is more important than ever.
+
+A data management strategy is essentially a long-term plan to collect data efficiently, outlining the ways data will be collected, how it will be stored and how it'll be used to meet goals of the business.
+
+However, before an organisation even considers collecting data, they must abide by the many data collection regulations around the world. Among the most well known laws are the USA's COPPA (Children's Online Privacy Protection Act) and Europe's GDPR (General Data Protection Regulation). Companies like Meta that have dodged these regulations and mishandled user data in the past have been fined upwards of £1 billion, so it is deeply imperative to work regulatory compliance into a data management strategy.
 
 [^1]: https://www.assetleadership.net/iso55000-base/iso-55000-asset-management-overview
 [^2]: https://en.wikipedia.org/wiki/WannaCry_ransomware_attack
