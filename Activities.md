@@ -60,5 +60,7 @@ Components of a disaster recovery plan include outlining a series of goals that 
 
 Disaster recovery as a service is also an option, with companies like VMware and Microsoft providing tools to cover all bases to assist in disaster recovery.
 
+Disaster recovery is also a regulatory requirement; laws like Federal Risk and Authorization Management Program (FedRAMP) require that businesses have contingency plans for events like cyberattacks and natural disasters.
+
 [^1]: https://www.assetleadership.net/iso55000-base/iso-55000-asset-management-overview
 [^2]: https://en.wikipedia.org/wiki/WannaCry_ransomware_attack
