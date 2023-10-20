@@ -4,7 +4,7 @@ Asset management is a method of organising and realising value of a company in t
 
 In the context of an IT support system, assets usually consist of computers, servers, software licenses and other devices. Asset management in an IT system consists of keeping track of who is using something, where that item is and how it is being used.
 
-Managing assets is highly important, especially in a space where people may be borrowing devices and moving them around an organisation's site. Losing track of an item could lead to losing it entirely, which would not only require a potentially costly replacement, but there could be irreplaceable or sensitive data on that lost item, which could spell trouble if that data lands in the wrong hands. The act of asset management can keep a paper trail of an item so it can be followed and recovered.
+Managing assets is highly important, especially in a space where people may be borrowing devices and moving them around an organisation's site. Losing track of an item could lead to losing it entirely, which would not only require a potentially costly replacement, but there could be irreplaceable or sensitive data on that lost item, which could spell trouble if that data lands in the wrong hands. The act of asset management can keep a paper trail of an asset so it can be followed and recovered.
 
 Asset management can be efficiently performed with software. They allow full tracking of assets, through methods like requiring a barcode scan while moving around the site, as well as using unique identifiers to know which device is which. Popular options include ManageEngine AssetExplorer and Asset Panda.
 
@@ -22,7 +22,12 @@ Lifecycle management can be easily broken down into five stages:
 
 - Maintenance - On a frequent basis throughout all use of an asset, it must be run through tests to ensure all aspects are functional. In the event of a persisting issue, a specialist from an asset's manufacturer may be called in to try and fix or replace hardware hopefully without disrupting operation. Software maintenance requires the organisation to always install updates issued by the developer to fix issues like bugs and security vulnerabilities.
 
-- Disposal - At some point, a piece of hardware or software may go into an end-of-life state by the manufacturer to be exceeded by a new product, or an organisation will determine that it's no longer needed for their operations. Methods of disposal may include reselling your items to another company, those costs can then go into the next planning stage for the next asset. If resale isn't possible, disposal may be a negative cost that goes into recycling it.
+- Disposal - At some point, a piece of hardware or software may go into an EOL (end-of-life) state by the manufacturer to be exceeded by a new product, or an organisation will determine that it's no longer needed for their operations. Methods of disposal may include reselling your items to another company, those costs can then go into the next planning stage for the next asset. If resale isn't possible, disposal may be a negative cost that goes into recycling it.
+
+Most software utilities for asset management do come with toolsuites for lifespan tracking as well as typical asset paper trail functionality.
+
+Staying up to date on the lifespan of assets is important, as unknowingly sticking to potentially unmaintained assets that are end-of-life by the manufacturer can cause massive issues for a business if a technical problem occurs. The shining example of an incident relating to poor lifecycle management was the WannaCry ransomware cyberattack that targeted the NHS in 2017. The NHS had been using computer systems running the EOL Windows XP operating system from Microsoft, leaving them wide open for attackers to infect their systems and cause millions in damages.[^2]
 
 
 [^1]: https://www.assetleadership.net/iso55000-base/iso-55000-asset-management-overview
+[^2]: https://en.wikipedia.org/wiki/WannaCry_ransomware_attack
