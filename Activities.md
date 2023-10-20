@@ -38,6 +38,8 @@ When the ticket is claimed by a support team member, they will attempt to solve 
 
 Some organisations may use their own proprietary ticketing system, but there are also plenty of enterprise software solutions like Zendesk and Zoho Desk that provide extra features. Some of which include AI-powered self servicing, detailed analytics systems, remote desktop services and the ability to hire outsourced teams of agents for organisations as an alternative to an organisation hiring a whole inhouse team.
 
+Ticketing is a clean and detailed form of tech support. They're easy to use for solving problems and are easy to look back on for future reference on a potentially similar problem. Considering it's prior popularity among businesses, it's a no brainer for most organisations to use this for employee tech support.
+
 
 [^1]: https://www.assetleadership.net/iso55000-base/iso-55000-asset-management-overview
 [^2]: https://en.wikipedia.org/wiki/WannaCry_ransomware_attack
