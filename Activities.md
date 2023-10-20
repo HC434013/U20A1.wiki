@@ -6,7 +6,7 @@ In the context of an IT support system, assets usually consist of computers, ser
 
 Managing assets is highly important, especially in a space where people may be borrowing devices and moving them around an organisation's site. Losing track of an item could lead to losing it entirely, which would not only require a potentially costly replacement, but there could be irreplaceable or sensitive data on that lost item, which could spell trouble if that data lands in the wrong hands. The act of asset management can keep a paper trail of an asset so it can be followed and recovered.
 
-Asset management can be efficiently performed with software. They allow full tracking of assets, through methods like requiring a barcode scan while moving around the site, as well as using unique identifiers to know which device is which. Popular options include ManageEngine AssetExplorer and Asset Panda.
+Asset management can be efficiently performed with software. They allow full tracking of assets, through methods like requiring a barcode scan while moving around the site, as well as using unique identifiers to know which device is which. There are also suites that offer realtime protection, with the ability to initiate remote desktop connections and anti-tamper alarms. The most popular options include ManageEngine AssetExplorer and Asset Panda.
 
 ## Asset Lifecycle Management
 
@@ -27,6 +27,16 @@ Lifecycle management can be easily broken down into five stages:
 Most software utilities for asset management do come with toolsuites for lifespan tracking as well as typical asset paper trail functionality.
 
 Staying up to date on the lifespan of assets is important, as unknowingly sticking to potentially unmaintained assets that are end-of-life by the manufacturer can cause massive issues for a business if a technical problem occurs. The shining example of an incident relating to poor lifecycle management was the WannaCry ransomware cyberattack that targeted the NHS in 2017. The NHS had been using computer systems running the EOL Windows XP operating system from Microsoft, leaving them wide open for attackers to infect their systems and cause millions in damages.[^2]
+
+## Support Ticketing
+
+A ticketing system is a tried and true technical support solution that allows an employee within an organisation to report an issue they're experiencing with the system. That ticket makes its way to an IT support team, who can work with the employee to resolve the problem. 
+
+To report the issue, an employee fills out a form that describes the problem to the support team and provides information to help identify what aspect of the system is having a problem. A typical ticket form asks for a brief description of the problem, more detailed information, the ID of the problematic machine, the ID for the employee and in some cases a suggested priority selector if the problem is an immediate risk to business operations.
+
+When the ticket is claimed by a support team member, they will attempt to solve the problem. They can update the ticket to keep a concise activity log and communicate in real time to the employee to request additional information or communicate troubleshooting options. When the issue is resolved the resolution method is logged and the ticket is closed and archived. If the problem persists or is stamped as a major system issue, the ticket may be escalated to higher staff that can handle it appropriately.
+
+Some organisations may use their own proprietary ticketing system, but there are also plenty of enterprise software solutions like Zendesk and Zoho Desk that provide extra features. Some of which include AI-powered self servicing, detailed analytics systems, remote desktop services and the ability to hire outsourced teams of agents for organisations as an alternative to an organisation hiring a whole inhouse team.
 
 
 [^1]: https://www.assetleadership.net/iso55000-base/iso-55000-asset-management-overview
