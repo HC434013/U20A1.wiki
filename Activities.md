@@ -58,5 +58,7 @@ Disaster recovery is an organisation's plan in the event of a problem that cause
 
 Components of a disaster recovery plan include outlining a series of goals that the organisation wants to achieve during the outage; a selection of bare minimum operative assets such as customer support for services you provide should be up and running again by a certain timeframe following an outage. 
 
+Disaster recovery as a service is also an option, with companies like VMware and Microsoft providing tools to cover all bases to assist in disaster recovery.
+
 [^1]: https://www.assetleadership.net/iso55000-base/iso-55000-asset-management-overview
 [^2]: https://en.wikipedia.org/wiki/WannaCry_ransomware_attack
