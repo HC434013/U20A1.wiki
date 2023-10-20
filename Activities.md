@@ -54,7 +54,7 @@ A lot of storage is also required for the data that organisations collect. Solut
 
 ## Disaster Recovery
 
-Disaster recovery is an organisation's plan in the event of a 
+Disaster recovery is an organisation's plan in the event of a problem that causes data loss. These causes could be natural disasters, a crucial component (e.g. a storage device) malfunctioning or even sabotage by an employee.
 
 [^1]: https://www.assetleadership.net/iso55000-base/iso-55000-asset-management-overview
 [^2]: https://en.wikipedia.org/wiki/WannaCry_ransomware_attack
