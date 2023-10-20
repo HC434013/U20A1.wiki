@@ -44,7 +44,7 @@ Ticketing is a clean and detailed form of tech support. They're easy to use for 
 
 The field of data management is when an organisation procures, analyses and stores data in a regulatory and secure way. More and more companies are becoming reliant on non-fungible assets nowadays to reach goals and make a profit, so forming a good data management strategy and keeping data secure is more important than ever.
 
-A data management strategy is essentially a long-term plan to collect data efficiently, outlining the ways data will be collected, how it will be stored and how it'll be used to meet goals of the business.
+A data management strategy is essentially a long-term plan to collect data efficiently, outlining the ways data will be collected, how it will be stored and how it'll be used to meet goals of the business. Part of it's design is to ensure that time and space isn't being wasted away on dummy data that won't be useful, as well as mitigating the inclusion of incorrect or duplicate data.
 
 However, before an organisation even considers collecting data, they must abide by the many data collection regulations around the world. Among the most well known laws are the USA's COPPA (Children's Online Privacy Protection Act) and Europe's GDPR (General Data Protection Regulation). Companies like Meta that have dodged these regulations and mishandled user data in the past have been fined upwards of £1 billion, so it is deeply imperative to work regulatory compliance into a data management strategy.
 
