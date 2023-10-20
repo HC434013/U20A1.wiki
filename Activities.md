@@ -56,7 +56,7 @@ A lot of storage is also required for the data that organisations collect. Solut
 
 Disaster recovery is an organisation's plan in the event of a problem that causes data loss and allows the company to continue doing business with as minimal damage as possible. Causes to execute a disaster recovery plan could be natural disasters, a crucial component (e.g. a storage device) malfunctioning resulting in an extended outage or even sabotage by an employee.
 
-Components of a disaster recovery plan include outlining a series of goals that the organisation wants to achieve during the outage; a selection of bare minimum operative assets such as customer support for services you provide should be up and running again. 
+Components of a disaster recovery plan include outlining a series of goals that the organisation wants to achieve during the outage; a selection of bare minimum operative assets such as customer support for services you provide should be up and running again by a certain timeframe following an outage. 
 
 [^1]: https://www.assetleadership.net/iso55000-base/iso-55000-asset-management-overview
 [^2]: https://en.wikipedia.org/wiki/WannaCry_ransomware_attack
